@@ -1,0 +1,16 @@
+# Re-check access and provider guidance before enabling any online adapter.
+current_squad:
+  interval_days: 7
+  trigger: confirmed_transfer
+current_matches:
+  trigger: after_matchday
+closed_seasons:
+  mode: immutable_with_explicit_correction_version
+errors:
+  access_denied: mark_unavailable_no_automatic_retry
+  transient: bounded_retry_using_retry_after
+  incomplete_response: mark_partial
+api_football:
+  published_free_limit_per_day: 100
+  planned_requests_per_utc_day: 80
+  reserved_for_diagnostics_and_retries: 20

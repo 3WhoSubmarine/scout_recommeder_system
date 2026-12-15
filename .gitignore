@@ -1,0 +1,45 @@
+# Python build and runtime files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+/IntroDS_Group16.pdf
+
+# Local databases, crawls, and generated datasets
+/data/**
+!/data/.gitkeep
+/crawl fotmob/
+/PlayerElo_training_bundle_20261213_094356/**/PlayerElo_data/**/*.csv
+/PlayerElo_training_bundle_20261213_094356/**/PlayerElo_data/**/*.parquet
+/PlayerElo_training_bundle_20261213_094356/**/PlayerElo_data/**/*.duckdb
+/reports/**/*.csv
+/reports/**/*.parquet
+/reports/**/*.json
+*.duckdb
+*.sqlite
+*.parquet
+*.csv
+*.jsonl
+*.rar
+*.zip
+*.tmp
+
+# Editor and operating system files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini

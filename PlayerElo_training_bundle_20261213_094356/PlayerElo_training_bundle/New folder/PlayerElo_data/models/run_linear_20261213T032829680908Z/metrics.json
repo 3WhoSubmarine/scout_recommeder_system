@@ -1,0 +1,670 @@
+{
+  "transfer_fit": {
+    "estimator": "ordinary_least_squares",
+    "target": "label_score (PlayerElo snapshot)",
+    "features": [
+      "player_age",
+      "player_elo",
+      "player_value_eur",
+      "source_club_elo",
+      "target_club_elo",
+      "target_role_player_count_top20",
+      "target_role_elo_mean_top20",
+      "target_role_elo_top3_mean",
+      "target_role_elo_max",
+      "target_coach_count",
+      "target_coach_elo",
+      "coach_possession",
+      "coach_chance_creation",
+      "coach_attacking",
+      "coach_dribbling",
+      "coach_pressing_duels",
+      "coach_discipline",
+      "source_style_possession",
+      "source_style_chance_creation",
+      "source_style_attacking",
+      "source_style_dribbling",
+      "source_style_pressing_duels",
+      "source_style_discipline",
+      "target_style_possession",
+      "target_style_chance_creation",
+      "target_style_attacking",
+      "target_style_dribbling",
+      "target_style_pressing_duels",
+      "target_style_discipline",
+      "player_position",
+      "source_league",
+      "target_league",
+      "same_league"
+    ],
+    "development_rows": 6632,
+    "development_players": 431,
+    "test_players": 67,
+    "transformed_nonconstant_fields": 54,
+    "design_rank": 43,
+    "test": {
+      "n": 1082,
+      "mae": 5.9816112782745305,
+      "rmse": 7.583803063080567,
+      "r2": 0.3530008322610564,
+      "mape_percent": 9.88962650830143,
+      "mape_n": 1082
+    },
+    "test_development_mean": {
+      "n": 1082,
+      "mae": 6.955858337662685,
+      "rmse": 9.428990533156668,
+      "r2": -0.00013822928171425275,
+      "mape_percent": 11.905897079924285,
+      "mape_n": 1082
+    },
+    "test_by_endpoint": {
+      "fit": {
+        "n": 8,
+        "mae": 11.603244302345052,
+        "rmse": 13.267312972334151,
+        "r2": -0.12458142675498918,
+        "mape_percent": 19.359919114076597,
+        "mape_n": 8
+      },
+      "opportunities": {
+        "n": 1074,
+        "mae": 5.939736916828941,
+        "rmse": 7.525379145673367,
+        "r2": 0.3566841365432972,
+        "mape_percent": 9.819084291498637,
+        "mape_n": 1074
+      }
+    },
+    "test_within_player_ranking": {
+      "players": 65,
+      "mean_spearman": 0.23089862025646854
+    },
+    "test_prediction_range": [
+      44.19495837981381,
+      92.95838041935946
+    ],
+    "data_sha256": "c796148a383d375fb3cc8f1f77bf395c07ce77d299931a00dec241b0542a92c6"
+  },
+  "squad_gap": {
+    "estimator": "independent_logistic_regression",
+    "C": 0.1,
+    "class_weight": null,
+    "sampling": "all eligible labeled rows, no resampling",
+    "features": [
+      "target_position_match_share",
+      "target_position_distinct_starters",
+      "target_position_lead_share",
+      "target_position_rating",
+      "target_matches",
+      "target_coach_matches",
+      "target_coach_elo",
+      "target_possession",
+      "target_xg",
+      "target_shots",
+      "target_box_touches",
+      "target_passes",
+      "target_fouls",
+      "target_coach_possession",
+      "target_coach_xg",
+      "target_coach_shots",
+      "target_coach_box_touches",
+      "target_coach_passes",
+      "target_coach_fouls",
+      "target_prior_xi_coverage",
+      "target_prior_position_coverage",
+      "target_prior_xi_distinct_players",
+      "target_position_minutes_depth",
+      "target_position_minutes_coverage",
+      "prior_position_weak_match_rate",
+      "prior_position_rated_matches",
+      "target_league",
+      "target_coach_formation"
+    ],
+    "development_support": {
+      "GK": {
+        "development_rows": 388,
+        "development_positives": 15
+      },
+      "RB": {
+        "development_rows": 234,
+        "development_positives": 22
+      },
+      "CB": {
+        "development_rows": 388,
+        "development_positives": 36
+      },
+      "LB": {
+        "development_rows": 235,
+        "development_positives": 24
+      },
+      "WB": {
+        "development_rows": 96,
+        "development_positives": 10
+      },
+      "DM": {
+        "development_rows": 109,
+        "development_positives": 20
+      },
+      "CM": {
+        "development_rows": 208,
+        "development_positives": 29
+      },
+      "AM": {
+        "development_rows": 175,
+        "development_positives": 21
+      },
+      "RW": {
+        "development_rows": 247,
+        "development_positives": 29
+      },
+      "LW": {
+        "development_rows": 248,
+        "development_positives": 27
+      },
+      "ST": {
+        "development_rows": 388,
+        "development_positives": 32
+      }
+    },
+    "split_audit": {
+      "train": {
+        "events": 292,
+        "cohorts": [
+          "2021-2022",
+          "2022-2023",
+          "2023-2024"
+        ],
+        "events_by_destination_league": {
+          "premier_league": 60,
+          "la_liga": 60,
+          "serie_a": 60,
+          "ligue_1": 58,
+          "bundesliga": 54
+        },
+        "positions": {
+          "GK": {
+            "rows": 292,
+            "labeled": 292,
+            "positive": 13,
+            "prevalence": 0.04452054794520548
+          },
+          "RB": {
+            "rows": 292,
+            "labeled": 176,
+            "positive": 18,
+            "prevalence": 0.10227272727272728
+          },
+          "CB": {
+            "rows": 292,
+            "labeled": 292,
+            "positive": 29,
+            "prevalence": 0.09931506849315068
+          },
+          "LB": {
+            "rows": 292,
+            "labeled": 177,
+            "positive": 17,
+            "prevalence": 0.096045197740113
+          },
+          "WB": {
+            "rows": 292,
+            "labeled": 73,
+            "positive": 6,
+            "prevalence": 0.0821917808219178
+          },
+          "DM": {
+            "rows": 292,
+            "labeled": 78,
+            "positive": 14,
+            "prevalence": 0.1794871794871795
+          },
+          "CM": {
+            "rows": 292,
+            "labeled": 170,
+            "positive": 26,
+            "prevalence": 0.15294117647058825
+          },
+          "AM": {
+            "rows": 292,
+            "labeled": 126,
+            "positive": 16,
+            "prevalence": 0.12698412698412698
+          },
+          "RW": {
+            "rows": 292,
+            "labeled": 181,
+            "positive": 21,
+            "prevalence": 0.11602209944751381
+          },
+          "LW": {
+            "rows": 292,
+            "labeled": 182,
+            "positive": 17,
+            "prevalence": 0.09340659340659341
+          },
+          "ST": {
+            "rows": 292,
+            "labeled": 292,
+            "positive": 22,
+            "prevalence": 0.07534246575342465
+          }
+        }
+      },
+      "validation": {
+        "events": 96,
+        "cohorts": [
+          "2024-2025"
+        ],
+        "events_by_destination_league": {
+          "serie_a": 20,
+          "premier_league": 20,
+          "la_liga": 20,
+          "ligue_1": 18,
+          "bundesliga": 18
+        },
+        "positions": {
+          "GK": {
+            "rows": 96,
+            "labeled": 96,
+            "positive": 2,
+            "prevalence": 0.020833333333333332
+          },
+          "RB": {
+            "rows": 96,
+            "labeled": 58,
+            "positive": 4,
+            "prevalence": 0.06896551724137931
+          },
+          "CB": {
+            "rows": 96,
+            "labeled": 96,
+            "positive": 7,
+            "prevalence": 0.07291666666666667
+          },
+          "LB": {
+            "rows": 96,
+            "labeled": 58,
+            "positive": 7,
+            "prevalence": 0.1206896551724138
+          },
+          "WB": {
+            "rows": 96,
+            "labeled": 23,
+            "positive": 4,
+            "prevalence": 0.17391304347826086
+          },
+          "DM": {
+            "rows": 96,
+            "labeled": 31,
+            "positive": 6,
+            "prevalence": 0.1935483870967742
+          },
+          "CM": {
+            "rows": 96,
+            "labeled": 38,
+            "positive": 3,
+            "prevalence": 0.07894736842105263
+          },
+          "AM": {
+            "rows": 96,
+            "labeled": 49,
+            "positive": 5,
+            "prevalence": 0.10204081632653061
+          },
+          "RW": {
+            "rows": 96,
+            "labeled": 66,
+            "positive": 8,
+            "prevalence": 0.12121212121212122
+          },
+          "LW": {
+            "rows": 96,
+            "labeled": 66,
+            "positive": 10,
+            "prevalence": 0.15151515151515152
+          },
+          "ST": {
+            "rows": 96,
+            "labeled": 96,
+            "positive": 10,
+            "prevalence": 0.10416666666666667
+          }
+        }
+      },
+      "test": {
+        "events": 96,
+        "cohorts": [
+          "2025-2026"
+        ],
+        "events_by_destination_league": {
+          "serie_a": 20,
+          "premier_league": 20,
+          "la_liga": 20,
+          "bundesliga": 18,
+          "ligue_1": 18
+        },
+        "positions": {
+          "GK": {
+            "rows": 96,
+            "labeled": 96,
+            "positive": 4,
+            "prevalence": 0.041666666666666664
+          },
+          "RB": {
+            "rows": 96,
+            "labeled": 52,
+            "positive": 6,
+            "prevalence": 0.11538461538461539
+          },
+          "CB": {
+            "rows": 96,
+            "labeled": 96,
+            "positive": 6,
+            "prevalence": 0.0625
+          },
+          "LB": {
+            "rows": 96,
+            "labeled": 52,
+            "positive": 1,
+            "prevalence": 0.019230769230769232
+          },
+          "WB": {
+            "rows": 96,
+            "labeled": 33,
+            "positive": 3,
+            "prevalence": 0.09090909090909091
+          },
+          "DM": {
+            "rows": 96,
+            "labeled": 48,
+            "positive": 4,
+            "prevalence": 0.08333333333333333
+          },
+          "CM": {
+            "rows": 96,
+            "labeled": 33,
+            "positive": 4,
+            "prevalence": 0.12121212121212122
+          },
+          "AM": {
+            "rows": 96,
+            "labeled": 47,
+            "positive": 6,
+            "prevalence": 0.1276595744680851
+          },
+          "RW": {
+            "rows": 96,
+            "labeled": 55,
+            "positive": 2,
+            "prevalence": 0.03636363636363636
+          },
+          "LW": {
+            "rows": 96,
+            "labeled": 55,
+            "positive": 3,
+            "prevalence": 0.05454545454545454
+          },
+          "ST": {
+            "rows": 96,
+            "labeled": 96,
+            "positive": 4,
+            "prevalence": 0.041666666666666664
+          }
+        }
+      },
+      "purged": {
+        "events": 0,
+        "cohorts": [],
+        "events_by_destination_league": {},
+        "positions": {
+          "GK": {
+            "rows": 0,
+            "labeled": 0,
+            "positive": 0,
+            "prevalence": null
+          },
+          "RB": {
+            "rows": 0,
+            "labeled": 0,
+            "positive": 0,
+            "prevalence": null
+          },
+          "CB": {
+            "rows": 0,
+            "labeled": 0,
+            "positive": 0,
+            "prevalence": null
+          },
+          "LB": {
+            "rows": 0,
+            "labeled": 0,
+            "positive": 0,
+            "prevalence": null
+          },
+          "WB": {
+            "rows": 0,
+            "labeled": 0,
+            "positive": 0,
+            "prevalence": null
+          },
+          "DM": {
+            "rows": 0,
+            "labeled": 0,
+            "positive": 0,
+            "prevalence": null
+          },
+          "CM": {
+            "rows": 0,
+            "labeled": 0,
+            "positive": 0,
+            "prevalence": null
+          },
+          "AM": {
+            "rows": 0,
+            "labeled": 0,
+            "positive": 0,
+            "prevalence": null
+          },
+          "RW": {
+            "rows": 0,
+            "labeled": 0,
+            "positive": 0,
+            "prevalence": null
+          },
+          "LW": {
+            "rows": 0,
+            "labeled": 0,
+            "positive": 0,
+            "prevalence": null
+          },
+          "ST": {
+            "rows": 0,
+            "labeled": 0,
+            "positive": 0,
+            "prevalence": null
+          }
+        }
+      }
+    },
+    "test": {
+      "macro": {
+        "average_precision": 0.1720935181728232,
+        "average_precision_positions": 11,
+        "brier": 0.06763812014478152,
+        "brier_positions": 11,
+        "log_loss": 0.2557583238247808,
+        "log_loss_positions": 11
+      },
+      "positions": {
+        "GK": {
+          "n": 96,
+          "positive": 4,
+          "average_precision": 0.06441475191475192,
+          "brier": 0.03988478782529651,
+          "log_loss": 0.17207886004320835
+        },
+        "RB": {
+          "n": 52,
+          "positive": 6,
+          "average_precision": 0.2595354836734147,
+          "brier": 0.09815459317866554,
+          "log_loss": 0.3389592212635461
+        },
+        "CB": {
+          "n": 96,
+          "positive": 6,
+          "average_precision": 0.12579245912579246,
+          "brier": 0.06092233411086253,
+          "log_loss": 0.239087613891068
+        },
+        "LB": {
+          "n": 52,
+          "positive": 1,
+          "average_precision": 0.047619047619047616,
+          "brier": 0.027929303444006334,
+          "log_loss": 0.14750379918650947
+        },
+        "WB": {
+          "n": 33,
+          "positive": 3,
+          "average_precision": 0.13055555555555556,
+          "brier": 0.0829149389039394,
+          "log_loss": 0.30541815112225723
+        },
+        "DM": {
+          "n": 48,
+          "positive": 4,
+          "average_precision": 0.12740384615384615,
+          "brier": 0.08524556434949847,
+          "log_loss": 0.3072336159038253
+        },
+        "CM": {
+          "n": 33,
+          "positive": 4,
+          "average_precision": 0.15515873015873016,
+          "brier": 0.11167168294658295,
+          "log_loss": 0.38084268754296496
+        },
+        "AM": {
+          "n": 47,
+          "positive": 6,
+          "average_precision": 0.15686813186813187,
+          "brier": 0.11366542821463757,
+          "log_loss": 0.3955615501832243
+        },
+        "RW": {
+          "n": 55,
+          "positive": 2,
+          "average_precision": 0.26785714285714285,
+          "brier": 0.033477861241003784,
+          "log_loss": 0.14651683756082495
+        },
+        "LW": {
+          "n": 55,
+          "positive": 3,
+          "average_precision": 0.5,
+          "brier": 0.04527846502433968,
+          "log_loss": 0.18500862641252527
+        },
+        "ST": {
+          "n": 96,
+          "positive": 4,
+          "average_precision": 0.057823550974642056,
+          "brier": 0.04487436235376391,
+          "log_loss": 0.1951305989626352
+        }
+      }
+    },
+    "test_prevalence_baseline": {
+      "macro": {
+        "average_precision": 0.07222472079822176,
+        "average_precision_positions": 11,
+        "brier": 0.06858926197072238,
+        "brier_positions": 11,
+        "log_loss": 0.26636828677635394,
+        "log_loss_positions": 11
+      },
+      "positions": {
+        "GK": {
+          "n": 96,
+          "positive": 4,
+          "average_precision": 0.041666666666666664,
+          "brier": 0.039933871262635943,
+          "log_loss": 0.1732479215725606
+        },
+        "RB": {
+          "n": 52,
+          "positive": 6,
+          "average_precision": 0.11538461538461539,
+          "brier": 0.10245673294564192,
+          "log_loss": 0.35973121952823717
+        },
+        "CB": {
+          "n": 96,
+          "positive": 6,
+          "average_precision": 0.0625,
+          "brier": 0.059575339840471586,
+          "log_loss": 0.24026236897011524
+        },
+        "LB": {
+          "n": 52,
+          "positive": 1,
+          "average_precision": 0.019230769230769232,
+          "brier": 0.02601519512518507,
+          "log_loss": 0.15105972732650155
+        },
+        "WB": {
+          "n": 33,
+          "positive": 3,
+          "average_precision": 0.09090909090909091,
+          "brier": 0.08294524584778595,
+          "log_loss": 0.3062728515450362
+        },
+        "DM": {
+          "n": 48,
+          "positive": 4,
+          "average_precision": 0.08333333333333333,
+          "brier": 0.08700413223140495,
+          "log_loss": 0.3290595521063105
+        },
+        "CM": {
+          "n": 33,
+          "positive": 4,
+          "average_precision": 0.12121212121212122,
+          "brier": 0.10691719511915938,
+          "log_loss": 0.37104206762224223
+        },
+        "AM": {
+          "n": 47,
+          "positive": 6,
+          "average_precision": 0.1276595744680851,
+          "brier": 0.11139286283409527,
+          "log_loss": 0.3820526001306728
+        },
+        "RW": {
+          "n": 55,
+          "positive": 2,
+          "average_precision": 0.03636363636363636,
+          "brier": 0.04186209618295338,
+          "log_loss": 0.19945712258169618
+        },
+        "LW": {
+          "n": 55,
+          "positive": 3,
+          "average_precision": 0.05454545454545454,
+          "brier": 0.05469464568753289,
+          "log_loss": 0.23082502978748085
+        },
+        "ST": {
+          "n": 96,
+          "positive": 4,
+          "average_precision": 0.041666666666666664,
+          "brier": 0.04168456460107983,
+          "log_loss": 0.18704069336903975
+        }
+      }
+    },
+    "data_sha256": "7c9ad8472daf42048a3ae0244b9184228b18ea068c5d55c49bfc7089b954d786"
+  }
+}

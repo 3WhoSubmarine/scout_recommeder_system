@@ -1,0 +1,33 @@
+schema_version: 0.2.0-offline-pilot
+snapshot: legacy_2026_11
+storage: data/processed/{snapshot_id}/{table}.parquet
+catalog: data/catalog.duckdb
+id_policy: "Provider-prefixed canonical IDs; cross-provider links require review."
+time_policy: "Event period and observation/publication time are distinct. Unknown publication time remains unknown."
+tables:
+  players: {grain: player, primary_key: [player_id], source: frozen_player_profile}
+  teams: {grain: team, primary_key: [team_id], source: frozen_player_career_and_fixture}
+  competitions: {grain: competition, primary_key: [competition_id], source: configured_fotmob_leagues}
+  seasons: {grain: competition_season, primary_key: [competition_id, season], source: listed_match_dates}
+  memberships: {grain: reported_player_team_interval, primary_key: [membership_id], source: frozen_player_career, verification: retrospective_unverified}
+  transfer_event_candidates: {grain: reported_career_move, primary_key: [candidate_event_id], source: frozen_player_career, verification: unverified}
+  transfer_events: {grain: verified_transfer, primary_key: [transfer_event_id], source: unavailable, verification: empty}
+  player_season_league_stats: {grain: player_competition_season, primary_key: [player_id, competition_id, season], source: frozen_league_player_season_table}
+  player_season_club_stats: {grain: player_team_competition_season, primary_key: [player_id, team_id, competition_id, season], source: single_provider_team_id_only}
+  unallocated_season_stats: {grain: player_competition_season, source: multi_or_missing_provider_team_id}
+  player_season_rate_metrics: {grain: player_competition_season, primary_key: [player_id, competition_id, season], source: player_season_league_stats, verification: descriptive_unshrunk}
+  matches: {grain: fixture, primary_key: [match_id], source: frozen_fixture_table}
+  player_match_stats: {grain: player_match, source: unavailable, verification: empty}
+  team_match_stats: {grain: team_match_metric, source: unavailable, verification: empty}
+  manager_match_observations: {grain: manager_team_match, source: frozen_coach_observations_table, verification: observed_span_only}
+  manager_tenures: {grain: verified_manager_appointment, source: unavailable, verification: empty}
+  provider_id_map: {grain: provider_entity_identifier, primary_key: [provider, entity_type, provider_id], source: provider_ids_and_frozen_crosswalks}
+  identity_review_queue: {grain: unresolved_provider_entity_identifier, source: provider_id_map}
+  tactical_profiles: {grain: scenario_cutoff_version, source: analyst_tactical_brief, verification: assumption}
+  tactical_observations: {grain: sourced_tactical_observation, source: unavailable, verification: empty}
+  role_requirements: {grain: scenario_slot_duty, source: analyst_tactical_brief, verification: assumption}
+  player_role_exposure: {grain: player_match_role, source: unavailable, verification: empty}
+  financial_observations: {grain: player_value_observation, source: unavailable, verification: empty}
+  feature_snapshots: {grain: player_destination_cutoff, primary_key: [scope_id, player_id], source: retrospective_membership_and_completed_season, verification: publication_time_unknown}
+quarantine:
+  invalid_membership_intervals: {condition: end_date_before_start_date, location: data/quarantine/{snapshot_id}/invalid_membership_intervals.parquet}

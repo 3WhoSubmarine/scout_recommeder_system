@@ -1,0 +1,35 @@
+version: offline_depth_v1
+scope_id: arsenal_premier_league_2025_07_01
+evidence_status: retrospective_workload_proxy
+expected_matches: 38
+minutes_per_match: 90
+candidate_min_prior_minutes: 900
+research_plan_max_additions: 3
+capacity_scenarios:
+  conservative: 0.75
+  base: 1.0
+  optimistic: 1.15
+slots:
+  - {id: GK, accepted_positions: [Keeper, keeper]}
+  - {id: LB, accepted_positions: [Left Back, Left Wing-Back]}
+  - {id: CB_left, accepted_positions: [Center Back]}
+  - {id: CB_right, accepted_positions: [Center Back]}
+  - {id: RB, accepted_positions: [Right Back, Right Wing-Back]}
+  - {id: DM, accepted_positions: [Defensive Midfielder]}
+  - {id: CM_left, accepted_positions: [Central Midfielder]}
+  - {id: CM_right, accepted_positions: [Central Midfielder]}
+  - {id: LW, accepted_positions: [Left Winger]}
+  - {id: RW, accepted_positions: [Right Winger]}
+  - {id: ST, accepted_positions: [Striker]}
+unmapped_positions:
+  - Attacking Midfielder
+  - Left Midfielder
+  - Right Midfielder
+  - midfielder
+  - defender
+  - forward
+  - Coach
+missing_prior_minutes: unknown_capacity_excluded_from_numeric_allocation
+quality_gap: unavailable_without_role_benchmarks
+capability_gap: unavailable_without_verified_role_evidence
+candidate_status: research_universe_not_transfer_eligible
