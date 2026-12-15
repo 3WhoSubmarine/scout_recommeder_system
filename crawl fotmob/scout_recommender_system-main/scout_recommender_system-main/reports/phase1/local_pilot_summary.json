@@ -1,0 +1,20 @@
+{
+  "clubs": {
+    "9825": "Arsenal",
+    "9937": "Brentford"
+  },
+  "season": "2024-2025",
+  "as_of_date": "2025-07-01",
+  "two_club_players": 52,
+  "control_players": 1,
+  "cases": {
+    "goalkeepers": 3,
+    "loan_spell": 16,
+    "jan_feb_start": 1,
+    "missing_detail": 1
+  },
+  "detail_status": {
+    "ok": 52,
+    "unavailable": 1
+  }
+}

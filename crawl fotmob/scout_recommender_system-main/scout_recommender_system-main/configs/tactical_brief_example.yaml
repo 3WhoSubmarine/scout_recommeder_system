@@ -1,0 +1,41 @@
+# Giả định của analyst cho thử nghiệm thuật toán, không phải kết luận về HLV.
+brief_id: arsenal_analyst_433_demo_v1
+brief_type: analyst_scenario
+author: project_analyst
+version: 1
+effective_as_of: "2025-07-01"
+evidence_status: assumption
+primary_scenario:
+  id: primary_433
+  base_formation: "4-3-3"
+  in_possession_shape: unknown
+  out_of_possession_shape: unknown
+  buildup: short_pass_preference
+  progression: unknown
+  chance_creation: unknown
+  pressing: unknown
+  defensive_block: unknown
+  transitions: unknown
+  set_pieces: unknown
+  asymmetric_fullback_duties:
+    left_fullback: overlapping
+    right_fullback: conservative
+  role_slots:
+    - slot: left_fullback
+      broad_role: FB/WB
+      duties: [wide_support, recovery_defending]
+      evidence: analyst_assumption
+    - slot: defensive_midfielder
+      broad_role: DM
+      duties: [holding_position, short_pass_option]
+      evidence: analyst_assumption
+    - slot: striker
+      broad_role: ST
+      duties: [central_box_presence]
+      evidence: analyst_assumption
+alternative_scenarios: []
+scenario_shares: unknown
+notes: >-
+  Chỉ dùng để kiểm tra contract và flow. Role requirements cụ thể cần được
+  analyst xác nhận, version và gắn evidence trước khi xuất shortlist.
+

@@ -1,0 +1,16 @@
+# .venv/
+# __pycache__/
+# *.pyc
+# *.egg-info/
+# build/
+# dist/
+# data/raw/**
+# data/staging/**
+# data/processed/**
+# data/features/**
+# data/quarantine/**
+# !data/raw/.gitkeep
+# !data/staging/.gitkeep
+# !data/processed/.gitkeep
+# !data/features/.gitkeep
+# !data/quarantine/.gitkeep

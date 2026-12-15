@@ -1,0 +1,15 @@
+{
+  "generated_at_utc": "2026-12-12T13:17:18+00:00",
+  "derived_files": 186,
+  "raw_collections": {
+    "New folder/players_json": 4338,
+    "New folder/FotMob_Big5_2021_2027/players": 6137,
+    "New folder/FotMob_Big5_2021_2027/_meta/league_stats": 2051,
+    "New folder/FotMob_Big5_2021_2027/_meta/lineup_ids": 25,
+    "New folder/FotMob_Big5_2021_2027/_meta/player_urls": 30,
+    "New folder/fotmob_data/raw/matches": 1154,
+    "New folder/fotmob_data/raw/leagues": 25,
+    "New folder/fotmob_data/raw/players": 0,
+    "New folder/PlayerElo_data/raw": 1527
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Football recruitment request",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["request_id", "club", "competition", "as_of_date", "manager", "tactical_brief", "ambition", "constraints"],
+  "properties": {
+    "request_id": {"type": "string", "minLength": 1},
+    "club": {"$ref": "#/$defs/providerEntity"},
+    "competition": {
+      "type": "object", "required": ["key", "name"], "additionalProperties": false,
+      "properties": {"key": {"type": "string", "minLength": 1}, "name": {"type": "string", "minLength": 1}}
+    },
+    "as_of_date": {"type": "string", "format": "date"},
+    "manager": {
+      "type": "object", "required": ["provider", "source_id", "name", "tenure_verification"],
+      "additionalProperties": false,
+      "properties": {
+        "provider": {"type": "string", "minLength": 1},
+        "source_id": {"type": "string", "minLength": 1},
+        "name": {"type": "string", "minLength": 1},
+        "tenure_verification": {"enum": ["pending", "verified", "conflict"]}
+      }
+    },
+    "tactical_brief": {
+      "type": "object", "required": ["brief_id", "type", "path"],
+      "additionalProperties": false,
+      "properties": {
+        "brief_id": {"type": "string", "minLength": 1},
+        "type": {"enum": ["analyst_scenario", "dated_statement"]},
+        "path": {"type": "string", "minLength": 1}
+      }
+    },
+    "ambition": {
+      "type": "object", "required": ["benchmark", "percentile"],
+      "additionalProperties": false,
+      "properties": {
+        "benchmark": {"enum": ["league_peer_percentile"]},
+        "percentile": {"type": "integer", "minimum": 1, "maximum": 99}
+      }
+    },
+    "constraints": {
+      "type": "object", "required": ["max_age", "budget", "registration_rules"],
+      "additionalProperties": false,
+      "properties": {
+        "max_age": {"type": ["integer", "null"], "minimum": 16, "maximum": 50},
+        "budget": {
+          "oneOf": [
+            {"type": "null"},
+            {"type": "object", "required": ["amount", "currency"], "additionalProperties": false,
+             "properties": {"amount": {"type": "number", "minimum": 0}, "currency": {"type": "string", "pattern": "^[A-Z]{3}$"}}}
+          ]
+        },
+        "registration_rules": {"enum": ["unverified", "verified"]}
+      }
+    }
+  },
+  "$defs": {
+    "providerEntity": {
+      "type": "object", "required": ["provider", "source_id", "name"],
+      "additionalProperties": false,
+      "properties": {
+        "provider": {"type": "string", "minLength": 1},
+        "source_id": {"type": "string", "minLength": 1},
+        "name": {"type": "string", "minLength": 1}
+      }
+    }
+  }
+}

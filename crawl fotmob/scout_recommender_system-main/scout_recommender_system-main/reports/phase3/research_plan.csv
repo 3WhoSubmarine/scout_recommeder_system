@@ -1,0 +1,4 @@
+step,player_id,name,position,marginal_depth_minutes,cumulative_allocated_minutes,cost_status,registration_status,recommendation_status
+1,fotmob:player:1010426,Keane Lewis-Potter,Left Back,1914.0,33224.0,unknown,unverified,research_only
+2,fotmob:player:1050166,Anthony Elanga,Right Winger,1685.0,34909.0,unknown,unverified,research_only
+3,fotmob:player:1021929,Jacob Ramsey,Central Midfielder,1457.0,36366.0,unknown,unverified,research_only

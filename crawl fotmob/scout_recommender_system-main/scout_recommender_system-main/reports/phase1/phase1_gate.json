@@ -1,0 +1,31 @@
+{
+  "scope_id": "arsenal_premier_league_2025_07_01",
+  "assessed_on": "2026-12-12",
+  "source_mode": "local_offline_snapshot",
+  "fixture_list_coverage": {
+    "Arsenal": 1.0,
+    "Brentford": 1.0,
+    "threshold": 0.95,
+    "status": "pass_for_local_fixture_index"
+  },
+  "profile_payload_coverage_within_league_stat_population": {
+    "Arsenal": 1.0,
+    "Brentford": 1.0,
+    "status": "pass_within_source_population_only"
+  },
+  "historical_squad_coverage_at_cutoff": {
+    "status": "unknown",
+    "reason": "no independent complete as-of roster and transfer panel"
+  },
+  "match_detail_coverage": {
+    "Arsenal": 0.10529999999999999,
+    "Brentford": 0.10529999999999999,
+    "status": "fail_for_empirical_tactics"
+  },
+  "fresh_free_api_response": {
+    "status": "not_probed_no_credentials"
+  },
+  "overall": "not_passed_for_manager_conditioned_mvp",
+  "allowed_next_work": "offline parsing, canonical schema and quality audits on frozen snapshot",
+  "prohibited_claim": "complete historical squad or manager-tactics coverage"
+}

@@ -17,25 +17,8 @@ dist/
 *.pem
 *.key
 secrets.*
-/IntroDS_Group16.pdf
 
-# Local databases, crawls, and generated datasets
-/data/**
-!/data/.gitkeep
-/crawl fotmob/
-/PlayerElo_training_bundle_20261213_094356/**/PlayerElo_data/**/*.csv
-/PlayerElo_training_bundle_20261213_094356/**/PlayerElo_data/**/*.parquet
-/PlayerElo_training_bundle_20261213_094356/**/PlayerElo_data/**/*.duckdb
-/reports/**/*.csv
-/reports/**/*.parquet
-/reports/**/*.json
-*.duckdb
-*.sqlite
-*.parquet
-*.csv
-*.jsonl
-*.rar
-*.zip
+# Keep temporary/incomplete files out, even when data is versioned.
 *.tmp
 
 # Editor and operating system files

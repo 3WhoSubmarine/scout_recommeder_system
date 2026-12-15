@@ -1,0 +1,24 @@
+{
+  "request_id": "arsenal_demo_2025_07_01",
+  "club": {"provider": "fotmob", "source_id": "9825", "name": "Arsenal"},
+  "competition": {"key": "premier_league", "name": "Premier League"},
+  "as_of_date": "2025-07-01",
+  "manager": {
+    "provider": "fotmob",
+    "source_id": "24011",
+    "name": "Mikel Arteta",
+    "tenure_verification": "pending"
+  },
+  "tactical_brief": {
+    "brief_id": "arsenal_analyst_433_demo_v1",
+    "type": "analyst_scenario",
+    "path": "configs/tactical_brief_example.yaml"
+  },
+  "ambition": {"benchmark": "league_peer_percentile", "percentile": 60},
+  "constraints": {
+    "max_age": null,
+    "budget": null,
+    "registration_rules": "unverified"
+  }
+}
+

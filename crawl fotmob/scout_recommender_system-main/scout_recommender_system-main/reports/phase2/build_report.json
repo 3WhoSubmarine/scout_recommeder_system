@@ -1,0 +1,49 @@
+{
+  "built_at_utc": "2026-12-12T13:50:55+00:00",
+  "schema_version": "0.2.0-offline-pilot",
+  "snapshot_id": "legacy_2026_11",
+  "profile_stage": {
+    "profiles": 6137,
+    "memberships": 44270,
+    "transfer_candidates": 44265,
+    "missing_dob": 0,
+    "invalid_player_id": 0,
+    "teams_from_career": 2424
+  },
+  "table_rows": {
+    "players": 6137,
+    "teams": 2424,
+    "competitions": 5,
+    "seasons": 30,
+    "memberships": 44249,
+    "transfer_event_candidates": 44244,
+    "transfer_events": 0,
+    "player_season_league_stats": 16308,
+    "player_season_club_stats": 16308,
+    "unallocated_season_stats": 0,
+    "player_season_rate_metrics": 16308,
+    "matches": 8913,
+    "player_match_stats": 0,
+    "team_match_stats": 0,
+    "manager_match_observations": 2308,
+    "manager_tenures": 0,
+    "provider_id_map": 9234,
+    "identity_review_queue": 328,
+    "tactical_profiles": 1,
+    "tactical_observations": 0,
+    "role_requirements": 5,
+    "player_role_exposure": 0,
+    "financial_observations": 0,
+    "feature_snapshots": 24,
+    "invalid_membership_intervals_quarantined": 21
+  },
+  "input_sha256": {
+    "club_crosswalk_table": "c3848256f50c9ae70887d79f815c53243b9e4146b7c0b0f3f2ad53a45a8f980a",
+    "coach_observations_table": "76a1a48b9df411b7ab437c6fdda2fc7a91ae5d5d1ee39401e43143e3f7899cb9",
+    "fixture_table": "1ed1a18bd05fb25bc62f65dc2d47780f8222014ecc5ef0ed905a9529760808fe",
+    "league_player_season_table": "1b3186fd0a5d5d1d23c584fabb222e1b3ff941f000770609d0fa18ffa0f7f276",
+    "league_team_season_table": "58081a17a7e72cf2b21ac62b7d58b8271989e547c3ded1ad8832cbeea632abfe",
+    "legacy_player_season_table": "0401303a05adba8dabb9b8c22c6cfcde43cb220404f61c801f0e8fb11c276278",
+    "player_crosswalk_table": "a65faa8093e9a53f199d4405e9ca029970f8a81eb80bc5f7263099a1540dd607"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "assessed_at_utc": "2026-12-12T13:50:58+00:00",
+  "snapshot_id": "legacy_2026_11",
+  "duplicate_keys": {
+    "players": 0,
+    "teams": 0,
+    "memberships": 0,
+    "matches": 0,
+    "league_stats": 0,
+    "club_stats": 0,
+    "provider_map": 0,
+    "feature_snapshots": 0
+  },
+  "orphan_joins": {
+    "membership_player": 0,
+    "membership_team": 0,
+    "club_stat_player": 0,
+    "club_stat_team": 0,
+    "match_home_team": 0,
+    "match_away_team": 0,
+    "manager_match": 0
+  },
+  "invalid_values": {
+    "membership_end_before_start": 0,
+    "negative_minutes": 0,
+    "implausible_league_minutes_over_4000": 0,
+    "birth_date_after_cutoff_in_feature": 0,
+    "future_season_in_feature": 0,
+    "rate_without_positive_minutes": 0
+  },
+  "coverage": {
+    "players": 6137,
+    "players_missing_dob": 0,
+    "memberships": 44249,
+    "memberships_missing_start": 5,
+    "memberships_invalid_interval_quarantined": 21,
+    "league_stat_rows": 16308,
+    "club_stat_rows": 16308,
+    "descriptive_rate_rows": 16308,
+    "rate_rows_under_900_minutes": 8099,
+    "unallocated_season_rows": 0,
+    "manager_match_observations": 2308,
+    "verified_manager_tenures": 0,
+    "verified_transfer_events": 0,
+    "unverified_transfer_candidates": 44244,
+    "crosswalks_needing_review": 328,
+    "arsenal_snapshot_players": 24,
+    "arsenal_snapshot_profiles_captured_after_cutoff": 24,
+    "arsenal_snapshot_missing_prior_minutes": 1
+  },
+  "structural_status": "pass"
+}

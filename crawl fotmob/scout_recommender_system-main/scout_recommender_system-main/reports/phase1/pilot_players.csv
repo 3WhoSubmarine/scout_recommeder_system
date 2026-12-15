@@ -1,0 +1,54 @@
+player_id,player_name,club_ids_in_2024_25_stats,minutes_2024_25,profile_found,detail_status,is_goalkeeper,has_loan_spell_in_target_clubs,has_jan_feb_2025_start_in_target_clubs,retro_active_target_spells_at_cutoff,control_outside_two_clubs,capture_time_status
+240538,Ben Mee,9937,181,True,ok,False,False,False,0,False,after_decision; publication_time_unknown
+246575,Raheem Sterling,9825,496,True,ok,False,True,False,0,False,after_decision; publication_time_unknown
+266520,Christian Nørgaard,9937,2829,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+282775,Jorginho,9825,702,True,ok,False,False,False,0,False,after_decision; publication_time_unknown
+318615,Leandro Trossard,9825,2550,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+330643,Mark Flekken,9937,3276,True,ok,True,False,False,0,False,after_decision; publication_time_unknown
+434325,Thomas Partey,9825,2799,True,ok,False,False,False,0,False,after_decision; publication_time_unknown
+534670,Martin Ødegaard,9825,2328,True,ok,False,True,False,1,False,after_decision; publication_time_unknown
+552718,Kristoffer Ajer,9937,1441,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+562727,David Raya,9825,3420,True,ok,True,True,False,1,False,after_decision; publication_time_unknown
+562892,Rico Henry,9937,94,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+574645,Mikel Merino,9825,1581,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+576165,Gabriel Jesus,9825,603,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+582499,Kieran Tierney,9825,252,True,ok,False,True,False,0,False,after_decision; publication_time_unknown
+623621,Oleksandr Zinchenko,9825,522,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+650616,Mathias Jensen,9937,852,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+654096,Declan Rice,9825,2833,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+664444,Takehiro Tomiyasu,9825,6,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+666857,Yoane Wissa,9937,2927,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+688273,Vitaly Janelt,9937,2266,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+711357,Ethan Pinnock,9937,1913,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+749736,Kai Havertz,9825,1874,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+776151,Ben White,9825,1198,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+795179,Gabriel,9825,2365,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+803343,Mads Roerslev,9937,1096,True,ok,False,True,False,1,False,after_decision; publication_time_unknown
+850962,Hákon Rafn Valdimarsson,9937,144,True,ok,True,False,False,1,False,after_decision; publication_time_unknown
+856685,Frank Onyeka,9937,23,True,ok,False,True,False,1,False,after_decision; publication_time_unknown
+886150,Edmond-Paris Maghoma,9937,112,True,ok,False,True,False,1,False,after_decision; publication_time_unknown
+888912,Mikkel Damsgaard,9937,2926,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+919435,Sepp van den Berg,9937,2588,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+923312,Bryan Mbeumo,9937,3415,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+942381,Jurriën Timber,9825,2422,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+955406,William Saliba,9825,3041,True,ok,False,True,False,1,False,after_decision; publication_time_unknown
+961306,Nathan Collins,9937,3420,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+961995,Bukayo Saka,9825,1735,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+963965,Fábio Carvalho,9937,446,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+1010426,Keane Lewis-Potter,9937,3101,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+1021586,Gabriel Martinelli,9825,2300,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+1021834,Jakub Kiwior,9825,1117,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+1083796,Kevin Schade,9937,2301,True,ok,False,True,False,1,False,after_decision; publication_time_unknown
+1098816,Nathan Butler-Oyedeji,9825,6,True,ok,False,False,False,0,False,after_decision; publication_time_unknown
+1105912,Riccardo Calafiori,9825,984,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+1157236,Yehor Yarmoliuk,9937,1442,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+1254234,Ethan Nwaneri,9825,889,True,ok,False,True,False,1,False,after_decision; publication_time_unknown
+1302005,Igor Thiago,9937,168,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+1341538,Ji-Soo Kim,9937,28,True,ok,False,True,False,1,False,after_decision; publication_time_unknown
+1406436,Myles Lewis-Skelly,9825,1370,True,ok,False,False,False,1,False,after_decision; publication_time_unknown
+1410396,Ryan Trevitt,9937,3,True,ok,False,True,False,1,False,after_decision; publication_time_unknown
+1429912,Michael Kayode,9937,528,True,ok,False,True,True,1,False,after_decision; publication_time_unknown
+1516030,Gustavo Nunes,9937,11,True,ok,False,True,False,1,False,after_decision; publication_time_unknown
+1524063,Yunus Emre Konak,9937,36,True,ok,False,True,False,1,False,after_decision; publication_time_unknown
+1574106,Jayden Meghoma,9937,4,True,ok,False,True,False,1,False,after_decision; publication_time_unknown
+179410,Idrissa Gana Gueye,,3067,True,unavailable,False,False,False,0,True,after_decision; publication_time_unknown

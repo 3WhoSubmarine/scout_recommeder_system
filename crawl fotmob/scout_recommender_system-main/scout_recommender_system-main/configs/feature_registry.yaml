@@ -1,0 +1,46 @@
+# Features currently materialized for the Arsenal 2025-07-01 offline pilot.
+version: foundation_v1
+grain: player_destination_team_as_of_date
+snapshot_table: feature_snapshots
+features:
+  age_at_cutoff:
+    source: players.birth_date
+    unit: years
+    temporal_rule: calculate_from_birth_date_at_as_of_date
+    availability: stable_identity_field
+  prior_minutes:
+    source: player_season_league_stats.minutes
+    unit: league_minutes
+    temporal_rule: latest_completed_2024_2025_season_only
+    missing_reason_field: prior_minutes_missing_reason
+    availability: retrospective_period_known_publication_unknown
+  prior_matches:
+    source: player_season_league_stats.matches
+    unit: league_matches
+    temporal_rule: latest_completed_2024_2025_season_only
+    availability: retrospective_period_known_publication_unknown
+  prior_goals:
+    source: player_season_league_stats.goals
+    unit: league_goals
+    temporal_rule: latest_completed_2024_2025_season_only
+    availability: retrospective_period_known_publication_unknown
+  prior_expected_goals:
+    source: player_season_league_stats.expected_goals
+    unit: provider_reported_total
+    temporal_rule: latest_completed_2024_2025_season_only
+    availability: source_definition_review_required
+excluded_from_historical_features:
+  - current_primary_team
+  - current_contract_end
+  - current_injury_status
+  - current_market_value
+  - current_playerelo_style_snapshot
+  - 2025_2026_or_later_outcomes
+next_versions_required:
+  - one_to_three_season_trends
+  - minutes_shrinkage
+  - role_league_percentiles
+  - player_role_exposure
+  - manager_observed_style
+  - role_requirement_interactions
+

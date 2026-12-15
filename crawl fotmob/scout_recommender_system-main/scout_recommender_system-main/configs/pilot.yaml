@@ -1,0 +1,28 @@
+# Scope kỹ thuật của MVP; nguồn và tenure còn phải qua phase 1–2 gates.
+scope_id: arsenal_premier_league_2025_07_01
+club:
+  provider: fotmob
+  source_id: "9825"
+  name: Arsenal
+competition:
+  provider: fotmob
+  key: premier_league
+  name: Premier League
+as_of_date: "2025-07-01"
+prior_completed_season: "2024-2025"
+manager:
+  provider: fotmob
+  source_id: "24011"
+  name: Mikel Arteta
+  tenure_verification: pending
+tactical_brief: configs/tactical_brief_example.yaml
+ambition:
+  benchmark: league_peer_percentile
+  percentile: 60
+collection:
+  initial_leagues: [premier_league]
+  initial_clubs: [Arsenal, Brentford]
+  approximate_players: 50
+  min_fixture_coverage: 0.95
+  min_historical_squad_coverage: 0.95
+

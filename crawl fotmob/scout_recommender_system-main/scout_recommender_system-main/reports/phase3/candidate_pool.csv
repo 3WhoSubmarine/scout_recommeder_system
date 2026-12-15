@@ -1,0 +1,273 @@
+player_id,name,position,prior_minutes,age_at_cutoff,eligibility_status,availability_status,cost_status,tactical_fit_status
+fotmob:player:1006676,Caleb Okoli,Center Back,1122,23,unverified,unknown,unknown,unverified
+fotmob:player:1010426,Keane Lewis-Potter,Left Back,3101,24,unverified,unknown,unknown,unverified
+fotmob:player:1013277,Toti Gomes,Center Back,2615,26,unverified,unknown,unknown,unverified
+fotmob:player:1021382,João Pedro,Striker,1953,23,unverified,unknown,unknown,unverified
+fotmob:player:1021929,Jacob Ramsey,Central Midfielder,1628,24,unverified,unknown,unknown,unverified
+fotmob:player:1030829,Jarrad Branthwaite,Center Back,2510,23,unverified,unknown,unknown,unverified
+fotmob:player:1035614,Manuel Ugarte,Defensive Midfielder,1789,24,unverified,unknown,unknown,unverified
+fotmob:player:1050166,Anthony Elanga,Right Winger,2507,23,unverified,unknown,unknown,unverified
+fotmob:player:1052898,Destiny Udogie,Left Back,1931,22,unverified,unknown,unknown,unverified
+fotmob:player:1070052,Amad Diallo,Right Winger,1901,22,unverified,unknown,unknown,unverified
+fotmob:player:1070712,Joško Gvardiol,Left Back,3279,23,unverified,unknown,unknown,unverified
+fotmob:player:1078788,Neco Williams,Left Back,2590,24,unverified,unknown,unknown,unverified
+fotmob:player:1079103,Jacob Greaves,Center Back,2205,24,unverified,unknown,unknown,unverified
+fotmob:player:1079485,Beto,Striker,1528,27,unverified,unknown,unknown,unverified
+fotmob:player:1083796,Kevin Schade,Left Winger,2301,23,unverified,unknown,unknown,unverified
+fotmob:player:1084981,Noni Madueke,Right Winger,2046,23,unverified,unknown,unknown,unverified
+fotmob:player:1086647,Cameron Archer,Striker,1432,23,unverified,unknown,unknown,unverified
+fotmob:player:1089691,Elliot Anderson,Defensive Midfielder,2742,22,unverified,unknown,unknown,unverified
+fotmob:player:1096327,Jakub Stolarczyk,Keeper,900,24,unverified,unknown,unknown,unverified
+fotmob:player:1096400,Levi Colwill,Center Back,3149,22,unverified,unknown,unknown,unverified
+fotmob:player:1097466,Micky van de Ven,Center Back,1018,24,unverified,unknown,unknown,unverified
+fotmob:player:1098096,Evanilson,Striker,2335,25,unverified,unknown,unknown,unverified
+fotmob:player:1098607,Jake O'Brien,Right Back,1569,24,unverified,unknown,unknown,unverified
+fotmob:player:1107280,Pape Sarr,Defensive Midfielder,1913,22,unverified,unknown,unknown,unverified
+fotmob:player:1107910,Valentino Livramento,Right Back,2842,22,unverified,unknown,unknown,unverified
+fotmob:player:1113903,Liam Delap,Striker,2612,22,unverified,unknown,unknown,unverified
+fotmob:player:1114979,Emmanuel Agbadou,Center Back,1411,28,unverified,unknown,unknown,unverified
+fotmob:player:1120224,Tyrick Mitchell,Left Wing-Back,3102,25,unverified,unknown,unknown,unverified
+fotmob:player:1128945,Rodrigo Muniz,Striker,951,24,unverified,unknown,unknown,unverified
+fotmob:player:1131987,Bart Verbruggen,Keeper,3240,22,unverified,unknown,unknown,unverified
+fotmob:player:1137668,Moisés Caicedo,Defensive Midfielder,3356,23,unverified,unknown,unknown,unverified
+fotmob:player:113836,Danny Welbeck,Striker,2122,34,unverified,unknown,unknown,unverified
+fotmob:player:1140003,Ilya Zabarnyi,Center Back,3113,22,unverified,unknown,unknown,unverified
+fotmob:player:1157236,Yehor Yarmoliuk,Defensive Midfielder,1442,21,unverified,unknown,unknown,unverified
+fotmob:player:1168311,Yasin Ayari,Defensive Midfielder,1966,21,unverified,unknown,unknown,unverified
+fotmob:player:1174296,André,Defensive Midfielder,2484,23,unverified,unknown,unknown,unverified
+fotmob:player:1174337,Sávio,Right Winger,1770,21,unverified,unknown,unknown,unverified
+fotmob:player:1174672,João Gomes,Defensive Midfielder,2987,24,unverified,unknown,unknown,unverified
+fotmob:player:1185748,Amadou Onana,Defensive Midfielder,1624,23,unverified,unknown,unknown,unverified
+fotmob:player:1195281,Miloš Kerkez,Left Back,3342,21,unverified,unknown,unknown,unverified
+fotmob:player:1197250,Malo Gusto,Right Back,1858,22,unverified,unknown,unknown,unverified
+fotmob:player:1197347,Nicolas Jackson,Striker,2238,24,unverified,unknown,unknown,unverified
+fotmob:player:1197655,Lewis Hall,Left Back,2192,20,unverified,unknown,unknown,unverified
+fotmob:player:1199272,Rasmus Højlund,Striker,2013,22,unverified,unknown,unknown,unverified
+fotmob:player:1200631,Lesley Ugochukwu,Central Midfielder,1664,21,unverified,unknown,unknown,unverified
+fotmob:player:1203661,Radu Drăgușin,Center Back,1251,23,unverified,unknown,unknown,unverified
+fotmob:player:1203665,Alejandro Garnacho,Left Winger,2195,21,unverified,unknown,unknown,unverified
+fotmob:player:1211437,Victor Kristiansen,Left Back,2489,22,unverified,unknown,unknown,unverified
+fotmob:player:1215652,Omari Hutchinson,Right Winger,2590,21,unverified,unknown,unknown,unverified
+fotmob:player:1227012,Simon Adingra,Left Wing-Back,1092,23,unverified,unknown,unknown,unverified
+fotmob:player:1250253,Dango Ouattara,Right Winger,2006,23,unverified,unknown,unknown,unverified
+fotmob:player:1288111,Mathys Tel,Left Winger,913,20,unverified,unknown,unknown,unverified
+fotmob:player:1288450,Rico Lewis,Right Back,1891,20,unverified,unknown,unknown,unverified
+fotmob:player:1292810,Kobbie Mainoo,Defensive Midfielder,1656,20,unverified,unknown,unknown,unverified
+fotmob:player:1292833,Tyler Dibling,Right Winger,1874,19,unverified,unknown,unknown,unverified
+fotmob:player:1296650,Adam Wharton,Defensive Midfielder,1326,21,unverified,unknown,unknown,unverified
+fotmob:player:1323305,Archie Gray,Defensive Midfielder,1743,19,unverified,unknown,unknown,unverified
+fotmob:player:1352713,Carlos Baleba,Defensive Midfielder,2670,21,unverified,unknown,unknown,unverified
+fotmob:player:1356312,Mateus Fernandes,Central Midfielder,2919,20,unverified,unknown,unknown,unverified
+fotmob:player:1358581,Leny Yoro,Center Back,1162,19,unverified,unknown,unknown,unverified
+fotmob:player:1367619,Dean Huijsen,Center Back,2422,20,unverified,unknown,unknown,unverified
+fotmob:player:1386775,Lucas Bergvall,Central Midfielder,1206,19,unverified,unknown,unknown,unverified
+fotmob:player:1400227,Yankuba Minteh,Right Winger,1840,20,unverified,unknown,unknown,unverified
+fotmob:player:1458711,Murillo,Center Back,3191,22,unverified,unknown,unknown,unverified
+fotmob:player:154280,Jordan Ayew,Striker,1664,33,unverified,unknown,unknown,unverified
+fotmob:player:157723,Christian Eriksen,Central Midfielder,1059,33,unverified,unknown,unknown,unverified
+fotmob:player:159833,Kyle Walker,Right Back,967,35,unverified,unknown,unknown,unverified
+fotmob:player:160447,Adam Smith,Right Back,1596,34,unverified,unknown,unknown,unverified
+fotmob:player:169719,Chris Wood,Striker,2976,33,unverified,unknown,unknown,unverified
+fotmob:player:178818,İlkay Gündogan,Defensive Midfielder,2227,34,unverified,unknown,unknown,unverified
+fotmob:player:179410,Idrissa Gueye,Defensive Midfielder,3067,35,unverified,unknown,unknown,unverified
+fotmob:player:181069,Matz Sels,Keeper,3420,33,unverified,unknown,unknown,unverified
+fotmob:player:185326,Sam Morsy,Defensive Midfielder,2753,33,unverified,unknown,unknown,unverified
+fotmob:player:188058,Daniel Burn,Center Back,3330,33,unverified,unknown,unknown,unverified
+fotmob:player:189982,Fabian Schär,Center Back,2937,33,unverified,unknown,unknown,unverified
+fotmob:player:191869,Kieran Trippier,Right Back,1308,34,unverified,unknown,unknown,unverified
+fotmob:player:201690,Lewis Dunk,Center Back,2083,33,unverified,unknown,unknown,unverified
+fotmob:player:205893,Jannik Vestergaard,Center Back,1395,32,unverified,unknown,unknown,unverified
+fotmob:player:208494,Casemiro,Defensive Midfielder,1497,33,unverified,unknown,unknown,unverified
+fotmob:player:209405,Virgil van Dijk,Center Back,3330,33,unverified,unknown,unknown,unverified
+fotmob:player:210111,Lucas Digne,Left Back,2358,31,unverified,unknown,unknown,unverified
+fotmob:player:210164,Alphonse Areola,Keeper,2259,32,unverified,unknown,unknown,unverified
+fotmob:player:212867,Heung-Min Son,Striker,2116,32,unverified,unknown,unknown,unverified
+fotmob:player:215168,Bernd Leno,Keeper,3420,33,unverified,unknown,unknown,unverified
+fotmob:player:215387,Jack Stephens,Center Back,1394,31,unverified,unknown,unknown,unverified
+fotmob:player:23354,Ashley Young,Right Back,1869,39,unverified,unknown,unknown,unverified
+fotmob:player:239219,Mateo Kovačić,Defensive Midfielder,2202,31,unverified,unknown,unknown,unverified
+fotmob:player:239920,Matt Doherty,Center Back,2113,33,unverified,unknown,unknown,unverified
+fotmob:player:243138,James Tarkowski,Center Back,2924,32,unverified,unknown,unknown,unverified
+fotmob:player:247761,Conor Coady,Defensive Midfielder,1713,32,unverified,unknown,unknown,unverified
+fotmob:player:255610,Harry Maguire,Center Back,1757,32,unverified,unknown,unknown,unverified
+fotmob:player:266520,Christian Nørgaard,Defensive Midfielder,2829,31,unverified,unknown,unknown,unverified
+fotmob:player:267371,Emerson,Left Back,2126,30,unverified,unknown,unknown,unverified
+fotmob:player:268375,Emiliano Martínez,Keeper,3195,32,unverified,unknown,unknown,unverified
+fotmob:player:276121,Ben Davies,Center Back,1330,32,unverified,unknown,unknown,unverified
+fotmob:player:276729,Stefan Ortega,Keeper,1099,32,unverified,unknown,unknown,unverified
+fotmob:player:279490,James Ward-Prowse,Defensive Midfielder,1440,30,unverified,unknown,unknown,unverified
+fotmob:player:280484,Nick Pope,Keeper,2520,33,unverified,unknown,unknown,unverified
+fotmob:player:286119,Jamie Vardy,Striker,2839,38,unverified,unknown,unknown,unverified
+fotmob:player:290410,Michael Keane,Center Back,1046,32,unverified,unknown,unknown,unverified
+fotmob:player:292313,Raúl Jiménez,Striker,2505,34,unverified,unknown,unknown,unverified
+fotmob:player:292462,Mohamed Salah,Right Winger,3377,33,unverified,unknown,unknown,unverified
+fotmob:player:295067,Will Hughes,Defensive Midfielder,2118,30,unverified,unknown,unknown,unverified
+fotmob:player:303919,Jordan Pickford,Keeper,3420,31,unverified,unknown,unknown,unverified
+fotmob:player:304455,Joël Veltman,Right Back,1699,33,unverified,unknown,unknown,unverified
+fotmob:player:307317,Vladimír Coufal,Right Back,1061,32,unverified,unknown,unknown,unverified
+fotmob:player:30973,Łukasz Fabiański,keeper,1161,40,unverified,unknown,unknown,unverified
+fotmob:player:319784,Alisson Becker,Keeper,2509,32,unverified,unknown,unknown,unverified
+fotmob:player:330643,Mark Flekken,Keeper,3276,32,unverified,unknown,unknown,unverified
+fotmob:player:352887,Abdoulaye Doucouré,Central Midfielder,2577,32,unverified,unknown,unknown,unverified
+fotmob:player:356406,John McGinn,Right Winger,2230,30,unverified,unknown,unknown,unverified
+fotmob:player:357880,Andrew Robertson,Left Back,2492,31,unverified,unknown,unknown,unverified
+fotmob:player:363364,Ederson,Keeper,2321,31,unverified,unknown,unknown,unverified
+fotmob:player:412357,Paul Onuachu,Striker,1044,31,unverified,unknown,unknown,unverified
+fotmob:player:416175,José Sá,Keeper,2609,32,unverified,unknown,unknown,unverified
+fotmob:player:419664,Tyrone Mings,Center Back,1121,32,unverified,unknown,unknown,unverified
+fotmob:player:421768,Wes Burns,Right Winger,933,30,unverified,unknown,unknown,unverified
+fotmob:player:421786,Mario Lemina,Defensive Midfielder,1363,31,unverified,unknown,unknown,unverified
+fotmob:player:434325,Thomas Partey,Central Midfielder,2799,32,unverified,unknown,unknown,unverified
+fotmob:player:435513,Ryan Manning,Left Back,1468,29,unverified,unknown,unknown,unverified
+fotmob:player:439369,Ryan Christie,Defensive Midfielder,2131,30,unverified,unknown,unknown,unverified
+fotmob:player:465750,Timothy Castagne,Right Back,1643,29,unverified,unknown,unknown,unverified
+fotmob:player:465960,Youri Tielemans,Defensive Midfielder,3032,28,unverified,unknown,unknown,unverified
+fotmob:player:466672,Jefferson Lerma,Center Back,2276,30,unverified,unknown,unknown,unverified
+fotmob:player:469804,Kenny Tete,Right Back,1779,29,unverified,unknown,unknown,unverified
+fotmob:player:470834,Nélson Semedo,Right Back,2891,31,unverified,unknown,unknown,unverified
+fotmob:player:477588,Álex Moreno,Left Back,959,32,unverified,unknown,unknown,unverified
+fotmob:player:488139,Bernardo Silva,Defensive Midfielder,2667,30,unverified,unknown,unknown,unverified
+fotmob:player:490868,Jan Bednarek,Center Back,2535,29,unverified,unknown,unknown,unverified
+fotmob:player:493647,Adama Traoré,Right Winger,1769,29,unverified,unknown,unknown,unverified
+fotmob:player:494417,Harry Wilson,Right Winger,1157,28,unverified,unknown,unknown,unverified
+fotmob:player:503659,Joachim Andersen,Center Back,2663,29,unverified,unknown,unknown,unverified
+fotmob:player:519835,Adam Armstrong,Striker,1252,28,unverified,unknown,unknown,unverified
+fotmob:player:521148,Jacob Murphy,Right Winger,2379,30,unverified,unknown,unknown,unverified
+fotmob:player:521318,Manuel Akanji,Center Back,2014,29,unverified,unknown,unknown,unverified
+fotmob:player:524437,Tomás Souček,Central Midfielder,2570,30,unverified,unknown,unknown,unverified
+fotmob:player:528453,Harry Winks,Defensive Midfielder,1540,29,unverified,unknown,unknown,unverified
+fotmob:player:533228,Wilfred Ndidi,Defensive Midfielder,2336,28,unverified,unknown,unknown,unverified
+fotmob:player:535936,Joelinton,Central Midfielder,2404,28,unverified,unknown,unknown,unverified
+fotmob:player:538501,Guglielmo Vicario,Keeper,2160,28,unverified,unknown,unknown,unverified
+fotmob:player:539939,James Bree,Right Back,1073,27,unverified,unknown,unknown,unverified
+fotmob:player:540088,Ollie Watkins,Striker,2610,29,unverified,unknown,unknown,unverified
+fotmob:player:540963,Sander Berge,Defensive Midfielder,2227,27,unverified,unknown,unknown,unverified
+fotmob:player:552718,Kristoffer Ajer,Center Back,1441,27,unverified,unknown,unknown,unverified
+fotmob:player:556972,Saša Lukić,Defensive Midfielder,2355,28,unverified,unknown,unknown,unverified
+fotmob:player:562724,Lewis Cook,Defensive Midfielder,2978,28,unverified,unknown,unknown,unverified
+fotmob:player:564842,Cameron Burgess,Center Back,1540,29,unverified,unknown,unknown,unverified
+fotmob:player:575779,Andreas Pereira,Defensive Midfielder,2022,29,unverified,unknown,unknown,unverified
+fotmob:player:586768,Guido Rodríguez,Central Midfielder,1155,31,unverified,unknown,unknown,unverified
+fotmob:player:591734,Dominic Solanke,Striker,2206,27,unverified,unknown,unknown,unverified
+fotmob:player:604785,Alex Iwobi,Defensive Midfielder,2994,29,unverified,unknown,unknown,unverified
+fotmob:player:609755,Kalvin Phillips,Central Midfielder,1239,29,unverified,unknown,unknown,unverified
+fotmob:player:611491,André Onana,Keeper,3060,29,unverified,unknown,unknown,unverified
+fotmob:player:612150,Dominic Calvert-Lewin,Striker,1613,28,unverified,unknown,unknown,unverified
+fotmob:player:614006,Rúben Dias,Center Back,2269,28,unverified,unknown,unknown,unverified
+fotmob:player:620618,Rodrigo Bentancur,Defensive Midfielder,1653,28,unverified,unknown,unknown,unverified
+fotmob:player:621515,Daichi Kamada,Defensive Midfielder,1554,28,unverified,unknown,unknown,unverified
+fotmob:player:643228,Alex Palmer,Keeper,1170,28,unverified,unknown,unknown,unverified
+fotmob:player:662428,Antonee Robinson,Left Back,3167,27,unverified,unknown,unknown,unverified
+fotmob:player:666857,Yoane Wissa,Striker,2927,28,unverified,unknown,unknown,unverified
+fotmob:player:671331,Leon Bailey,Right Winger,1143,27,unverified,unknown,unknown,unverified
+fotmob:player:674014,David Brooks,Right Winger,949,27,unverified,unknown,unknown,unverified
+fotmob:player:682548,Ola Aina,Right Back,3003,28,unverified,unknown,unknown,unverified
+fotmob:player:683402,Tosin Adarabioyo,Center Back,1404,27,unverified,unknown,unknown,unverified
+fotmob:player:688273,Vitaly Janelt,Defensive Midfielder,2266,27,unverified,unknown,unknown,unverified
+fotmob:player:690107,Alexander Isak,Striker,2769,25,unverified,unknown,unknown,unverified
+fotmob:player:690149,Axel Tuanzebe,Center Back,1717,27,unverified,unknown,unknown,unverified
+fotmob:player:693678,Wout Faes,Center Back,2812,27,unverified,unknown,unknown,unverified
+fotmob:player:696365,Marcus Rashford,Left Winger,1426,27,unverified,unknown,unknown,unverified
+fotmob:player:696443,Issa Diop,Center Back,1335,28,unverified,unknown,unknown,unverified
+fotmob:player:704523,Christopher Nkunku,Striker,911,27,unverified,unknown,unknown,unverified
+fotmob:player:706297,Jean-Philippe Mateta,Striker,2654,28,unverified,unknown,unknown,unverified
+fotmob:player:708890,Carlos Soler,Central Midfielder,1404,28,unverified,unknown,unknown,unverified
+fotmob:player:710158,James Justin,Center Back,2920,27,unverified,unknown,unknown,unverified
+fotmob:player:710159,Ezri Konsa,Center Back,2937,27,unverified,unknown,unknown,unverified
+fotmob:player:711357,Ethan Pinnock,Center Back,1913,32,unverified,unknown,unknown,unverified
+fotmob:player:719219,Konstantinos Mavropanos,Center Back,2037,27,unverified,unknown,unknown,unverified
+fotmob:player:719330,Dean Henderson,Keeper,3420,28,unverified,unknown,unknown,unverified
+fotmob:player:72241,Martin Dúbravka,Keeper,900,36,unverified,unknown,unknown,unverified
+fotmob:player:724306,Yves Bissouma,Defensive Midfielder,1405,28,unverified,unknown,unknown,unverified
+fotmob:player:729731,Matty Cash,Right Back,2077,27,unverified,unknown,unknown,unverified
+fotmob:player:729769,Tyler Adams,Defensive Midfielder,1965,26,unverified,unknown,unknown,unverified
+fotmob:player:734042,Kyle Walker-Peters,Right Back,2922,28,unverified,unknown,unknown,unverified
+fotmob:player:737066,Erling Haaland,Striker,2741,24,unverified,unknown,unknown,unverified
+fotmob:player:746395,Aaron Ramsdale,Keeper,2700,27,unverified,unknown,unknown,unverified
+fotmob:player:751550,Diogo Dalot,Right Back,2813,26,unverified,unknown,unknown,unverified
+fotmob:player:751649,Jack Harrison,Right Winger,2083,28,unverified,unknown,unknown,unverified
+fotmob:player:759580,Stephy Mavididi,Left Winger,1613,27,unverified,unknown,unknown,unverified
+fotmob:player:760320,Aaron Wan-Bissaka,Right Back,3154,27,unverified,unknown,unknown,unverified
+fotmob:player:760359,Harvey Barnes,Left Winger,1755,27,unverified,unknown,unknown,unverified
+fotmob:player:760712,Trent Alexander-Arnold,Right Back,2377,26,unverified,unknown,unknown,unverified
+fotmob:player:760752,Arijanet Murić,Keeper,1620,26,unverified,unknown,unknown,unverified
+fotmob:player:765693,Orel Mangala,Central Midfielder,1255,27,unverified,unknown,unknown,unverified
+fotmob:player:766611,Nikola Milenković,Center Back,3330,27,unverified,unknown,unknown,unverified
+fotmob:player:768331,Igor Julio,Center Back,960,27,unverified,unknown,unknown,unverified
+fotmob:player:769166,Jean-Ricner Bellegarde,Central Midfielder,1681,27,unverified,unknown,unknown,unverified
+fotmob:player:769895,Matthijs de Ligt,Center Back,2128,25,unverified,unknown,unknown,unverified
+fotmob:player:775539,Noussair Mazraoui,Left Back,2848,27,unverified,unknown,unknown,unverified
+fotmob:player:775614,Ryan Yates,Defensive Midfielder,1904,27,unverified,unknown,unknown,unverified
+fotmob:player:776689,Caoimhín Kelleher,Keeper,900,26,unverified,unknown,unknown,unverified
+fotmob:player:783505,Edson Álvarez,Defensive Midfielder,1781,27,unverified,unknown,unknown,unverified
+fotmob:player:785411,Marcos Senesi,Center Back,1108,28,unverified,unknown,unknown,unverified
+fotmob:player:786580,Marshall Munetsi,Defensive Midfielder,1079,29,unverified,unknown,unknown,unverified
+fotmob:player:789066,Cristian Romero,Center Back,1420,27,unverified,unknown,unknown,unverified
+fotmob:player:789571,Robert Sánchez,Keeper,2880,27,unverified,unknown,unknown,unverified
+fotmob:player:789578,Dara O'Shea,Center Back,3123,26,unverified,unknown,unknown,unverified
+fotmob:player:789630,Marcus Tavernier,Left Winger,1938,26,unverified,unknown,unknown,unverified
+fotmob:player:792645,Pau Torres,Center Back,2020,28,unverified,unknown,unknown,unverified
+fotmob:player:793907,Trevoh Chalobah,Center Back,1974,25,unverified,unknown,unknown,unverified
+fotmob:player:801120,Jens-Lys Cajuste,Defensive Midfielder,1976,25,unverified,unknown,unknown,unverified
+fotmob:player:806552,Cody Gakpo,Left Winger,1939,26,unverified,unknown,unknown,unverified
+fotmob:player:807729,Reece James,Defensive Midfielder,1064,25,unverified,unknown,unknown,unverified
+fotmob:player:816325,Boubacar Kamara,Defensive Midfielder,1725,25,unverified,unknown,unknown,unverified
+fotmob:player:820140,Ibrahima Konaté,Center Back,2565,26,unverified,unknown,unknown,unverified
+fotmob:player:821100,Jørgen Strand Larsen,Striker,2599,25,unverified,unknown,unknown,unverified
+fotmob:player:827315,Nicolás Dominguez,Defensive Midfielder,1970,27,unverified,unknown,unknown,unverified
+fotmob:player:831489,Alexis Mac Allister,Defensive Midfielder,2607,26,unverified,unknown,unknown,unverified
+fotmob:player:839204,Omar Marmoush,Striker,1182,26,unverified,unknown,unknown,unverified
+fotmob:player:843040,Pedro Neto,Right Winger,2268,25,unverified,unknown,unknown,unverified
+fotmob:player:844425,Marc Guéhi,Center Back,3059,24,unverified,unknown,unknown,unverified
+fotmob:player:844943,Flynn Downes,Defensive Midfielder,2154,26,unverified,unknown,unknown,unverified
+fotmob:player:846005,Dominik Szoboszlai,Defensive Midfielder,2496,24,unverified,unknown,unknown,unverified
+fotmob:player:846381,Jadon Sancho,Right Winger,1764,25,unverified,unknown,unknown,unverified
+fotmob:player:846383,Callum Hudson-Odoi,Left Winger,2201,24,unverified,unknown,unknown,unverified
+fotmob:player:847983,Lisandro Martínez,Center Back,1754,27,unverified,unknown,unknown,unverified
+fotmob:player:848034,Santiago Bueno,Center Back,1682,26,unverified,unknown,unknown,unverified
+fotmob:player:850354,Bruno Guimarães,Central Midfielder,3282,27,unverified,unknown,unknown,unverified
+fotmob:player:859282,Daniel Muñoz,Right Wing-Back,3233,29,unverified,unknown,unknown,unverified
+fotmob:player:860914,Luis Díaz,Left Winger,2410,28,unverified,unknown,unknown,unverified
+fotmob:player:862608,Kaoru Mitoma,Left Winger,2608,28,unverified,unknown,unknown,unverified
+fotmob:player:863098,Matheus Cunha,Left Winger,2600,26,unverified,unknown,unknown,unverified
+fotmob:player:865931,Maximilian Kilman,Center Back,3349,28,unverified,unknown,unknown,unverified
+fotmob:player:866686,Matthew O'Riley,Right Winger,937,24,unverified,unknown,unknown,unverified
+fotmob:player:866688,Luke Woolfenden,Center Back,1186,26,unverified,unknown,unknown,unverified
+fotmob:player:867414,Sandro Tonali,Central Midfielder,2631,25,unverified,unknown,unknown,unverified
+fotmob:player:873014,Oliver Skipp,Defensive Midfielder,1120,24,unverified,unknown,unknown,unverified
+fotmob:player:873289,Marc Cucurella,Left Back,2989,26,unverified,unknown,unknown,unverified
+fotmob:player:874025,Vitaliy Mykolenko,Left Back,3084,26,unverified,unknown,unknown,unverified
+fotmob:player:877401,Calvin Bassey,Center Back,3074,25,unverified,unknown,unknown,unverified
+fotmob:player:882401,Boubakary Soumaré,Defensive Midfielder,2170,26,unverified,unknown,unknown,unverified
+fotmob:player:891743,Mohammed Kudus,Right Winger,2601,24,unverified,unknown,unknown,unverified
+fotmob:player:894803,Djed Spence,Left Back,1790,24,unverified,unknown,unknown,unverified
+fotmob:player:906937,Anthony Gordon,Left Winger,2444,24,unverified,unknown,unknown,unverified
+fotmob:player:914402,Jack Clarke,Left Winger,1170,24,unverified,unknown,unknown,unverified
+fotmob:player:916332,Luke Thomas,Left Back,1112,24,unverified,unknown,unknown,unverified
+fotmob:player:917802,Wesley Fofana,Center Back,1176,24,unverified,unknown,unknown,unverified
+fotmob:player:919435,Sepp van den Berg,Center Back,2588,23,unverified,unknown,unknown,unverified
+fotmob:player:923312,Bryan Mbeumo,Striker,3415,25,unverified,unknown,unknown,unverified
+fotmob:player:924610,Yukinari Sugawara,Right Back,1555,25,unverified,unknown,unknown,unverified
+fotmob:player:933576,Antoine Semenyo,Right Winger,3209,25,unverified,unknown,unknown,unverified
+fotmob:player:933768,Curtis Jones,Defensive Midfielder,1710,24,unverified,unknown,unknown,unverified
+fotmob:player:933845,Rayan Aït-Nouri,Left Back,3127,24,unverified,unknown,unknown,unverified
+fotmob:player:939542,Dwight McNeil,Right Winger,1371,25,unverified,unknown,unknown,unverified
+fotmob:player:941573,Pedro Porro,Right Back,2608,25,unverified,unknown,unknown,unverified
+fotmob:player:942368,Jérémy Doku,Left Winger,1513,23,unverified,unknown,unknown,unverified
+fotmob:player:950474,James Garner,Defensive Midfielder,1594,24,unverified,unknown,unknown,unverified
+fotmob:player:950485,Maxence Lacroix,Center Back,3118,25,unverified,unknown,unknown,unverified
+fotmob:player:950561,Darwin Núñez,Striker,1118,26,unverified,unknown,unknown,unverified
+fotmob:player:950829,Chris Richards,Center Back,1924,25,unverified,unknown,unknown,unverified
+fotmob:player:950830,Joshua Zirkzee,Striker,1392,24,unverified,unknown,unknown,unverified
+fotmob:player:955214,Jean-Clair Todibo,Center Back,1831,25,unverified,unknown,unknown,unverified
+fotmob:player:955529,Matheus Nunes,Right Back,1673,26,unverified,unknown,unknown,unverified
+fotmob:player:956683,Ryan Gravenberch,Defensive Midfielder,3168,23,unverified,unknown,unknown,unverified
+fotmob:player:956925,Georginio Rutter,Striker,1666,23,unverified,unknown,unknown,unverified
+fotmob:player:961306,Nathan Collins,Center Back,3420,24,unverified,unknown,unknown,unverified
+fotmob:player:965764,Iliman Ndiaye,Right Winger,2440,25,unverified,unknown,unknown,unverified
+fotmob:player:966021,Taylor Harwood-Bellis,Center Back,2828,23,unverified,unknown,unknown,unverified
+fotmob:player:966026,Ian Maatsen,Left Back,1128,23,unverified,unknown,unknown,unverified
+fotmob:player:967941,Mads Hermansen,Keeper,2385,24,unverified,unknown,unknown,unverified
+fotmob:player:970243,Mats Wieffer,Right Back,1008,25,unverified,unknown,unknown,unverified
+fotmob:player:974618,Jan Paul van Hecke,Center Back,2959,25,unverified,unknown,unknown,unverified
+fotmob:player:980381,Leif Davis,Left Back,2746,25,unverified,unknown,unknown,unverified

@@ -1,0 +1,11 @@
+provider,league,season,club_id,club,field,nonnull_count,eligible_count,coverage_pct,source_capture_status
+fotmob_local_offline,premier_league,2024-2025,9825,Arsenal,fixture_listed,38,38,100.0,retrospective_2026_capture
+fotmob_local_offline,premier_league,2024-2025,9825,Arsenal,profile_payload,24,24,100.0,retrospective_2026_capture
+fotmob_local_offline,premier_league,2024-2025,9825,Arsenal,detailed_player_entry,24,24,100.0,retrospective_2026_capture
+fotmob_local_offline,premier_league,2024-2025,9825,Arsenal,raw_match_page,4,38,10.53,retrospective_2026_capture
+fotmob_local_offline,premier_league,2024-2025,9825,Arsenal,materialized_match,0,38,0.0,retrospective_2026_capture
+fotmob_local_offline,premier_league,2024-2025,9937,Brentford,fixture_listed,38,38,100.0,retrospective_2026_capture
+fotmob_local_offline,premier_league,2024-2025,9937,Brentford,profile_payload,28,28,100.0,retrospective_2026_capture
+fotmob_local_offline,premier_league,2024-2025,9937,Brentford,detailed_player_entry,28,28,100.0,retrospective_2026_capture
+fotmob_local_offline,premier_league,2024-2025,9937,Brentford,raw_match_page,4,38,10.53,retrospective_2026_capture
+fotmob_local_offline,premier_league,2024-2025,9937,Brentford,materialized_match,0,38,0.0,retrospective_2026_capture

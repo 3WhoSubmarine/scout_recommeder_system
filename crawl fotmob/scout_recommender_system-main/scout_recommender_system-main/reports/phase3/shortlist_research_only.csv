@@ -1,0 +1,26 @@
+player_id,name,position,role_group,prior_minutes,baseline_allocated_minutes,with_candidate_allocated_minutes,marginal_depth_minutes,candidate_allocated_minutes,tactical_fit_status,availability_status,registration_status,cost_status,recommendation_status
+fotmob:player:1006676,Caleb Okoli,Center Back,CB,1122,31310.0,31621.0,311.0,311.0,unverified,unknown,unverified,unknown,research_only
+fotmob:player:1013277,Toti Gomes,Center Back,CB,2615,31310.0,31621.0,311.0,311.0,unverified,unknown,unverified,unknown,research_only
+fotmob:player:1030829,Jarrad Branthwaite,Center Back,CB,2510,31310.0,31621.0,311.0,311.0,unverified,unknown,unverified,unknown,research_only
+fotmob:player:1079103,Jacob Greaves,Center Back,CB,2205,31310.0,31621.0,311.0,311.0,unverified,unknown,unverified,unknown,research_only
+fotmob:player:1096400,Levi Colwill,Center Back,CB,3149,31310.0,31621.0,311.0,311.0,unverified,unknown,unverified,unknown,research_only
+fotmob:player:1021929,Jacob Ramsey,Central Midfielder,CM,1628,31310.0,32767.0,1457.0,1457.0,unverified,unknown,unverified,unknown,research_only
+fotmob:player:1200631,Lesley Ugochukwu,Central Midfielder,CM,1664,31310.0,32767.0,1457.0,1457.0,unverified,unknown,unverified,unknown,research_only
+fotmob:player:1356312,Mateus Fernandes,Central Midfielder,CM,2919,31310.0,32767.0,1457.0,1457.0,unverified,unknown,unverified,unknown,research_only
+fotmob:player:352887,Abdoulaye Doucouré,Central Midfielder,CM,2577,31310.0,32767.0,1457.0,1457.0,unverified,unknown,unverified,unknown,research_only
+fotmob:player:434325,Thomas Partey,Central Midfielder,CM,2799,31310.0,32767.0,1457.0,1457.0,unverified,unknown,unverified,unknown,research_only
+fotmob:player:1010426,Keane Lewis-Potter,Left Back,LB,3101,31310.0,33224.0,1914.0,1914.0,unverified,unknown,unverified,unknown,research_only
+fotmob:player:1052898,Destiny Udogie,Left Back,LB,1931,31310.0,33224.0,1914.0,1914.0,unverified,unknown,unverified,unknown,research_only
+fotmob:player:1070712,Joško Gvardiol,Left Back,LB,3279,31310.0,33224.0,1914.0,1914.0,unverified,unknown,unverified,unknown,research_only
+fotmob:player:1078788,Neco Williams,Left Back,LB,2590,31310.0,33224.0,1914.0,1914.0,unverified,unknown,unverified,unknown,research_only
+fotmob:player:1120224,Tyrick Mitchell,Left Wing-Back,LB,3102,31310.0,33224.0,1914.0,1914.0,unverified,unknown,unverified,unknown,research_only
+fotmob:player:1050166,Anthony Elanga,Right Winger,RW,2507,31310.0,32995.0,1685.0,1685.0,unverified,unknown,unverified,unknown,research_only
+fotmob:player:1070052,Amad Diallo,Right Winger,RW,1901,31310.0,32995.0,1685.0,1685.0,unverified,unknown,unverified,unknown,research_only
+fotmob:player:1084981,Noni Madueke,Right Winger,RW,2046,31310.0,32995.0,1685.0,1685.0,unverified,unknown,unverified,unknown,research_only
+fotmob:player:1174337,Sávio,Right Winger,RW,1770,31310.0,32995.0,1685.0,1685.0,unverified,unknown,unverified,unknown,research_only
+fotmob:player:1215652,Omari Hutchinson,Right Winger,RW,2590,31310.0,32995.0,1685.0,1685.0,unverified,unknown,unverified,unknown,research_only
+fotmob:player:1021382,João Pedro,Striker,ST,1953,31310.0,32253.0,943.0,943.0,unverified,unknown,unverified,unknown,research_only
+fotmob:player:1079485,Beto,Striker,ST,1528,31310.0,32253.0,943.0,943.0,unverified,unknown,unverified,unknown,research_only
+fotmob:player:1086647,Cameron Archer,Striker,ST,1432,31310.0,32253.0,943.0,943.0,unverified,unknown,unverified,unknown,research_only
+fotmob:player:1098096,Evanilson,Striker,ST,2335,31310.0,32253.0,943.0,943.0,unverified,unknown,unverified,unknown,research_only
+fotmob:player:1113903,Liam Delap,Striker,ST,2612,31310.0,32253.0,943.0,943.0,unverified,unknown,unverified,unknown,research_only

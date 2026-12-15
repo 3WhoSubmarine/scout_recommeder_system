@@ -1,0 +1,66 @@
+# Assessed 2026-12-12. "documented" means public documentation checked;
+# "probed" requires an authenticated response and field-level coverage audit.
+sources:
+  fotmob_legacy_local:
+    method: offline_import_only
+    status: imported_legacy_snapshot
+    provider: fotmob
+    available_seasons: ["2021-2022", "2022-2023", "2023-2024", "2024-2025", "2025-2026", "2026-2027"]
+    entities: [player, league_stat, fixture, sampled_match, lineup_index]
+    new_collection_enabled: false
+    fetched_at: mixed_embedded_or_unknown
+    historical_publication_time: unknown
+    completeness: see_reports_phase1_coverage_by_source_season_csv
+    permission_basis: existing_local_files_offline_only
+    evidence: https://www.fotmob.com/
+  api_football_free:
+    method: documented_rest_api
+    status: not_probed_no_key
+    credential_env: API_FOOTBALL_KEY
+    documented_free_season_start_years_as_of_2026: [2022, 2023, 2024]
+    documented_requests_per_day: 100
+    planned_requests_per_day: 80
+    documented_player_pages_free: 3
+    entities_to_probe: [league, team, fixture, team_statistics, player_statistics, lineup, transfer]
+    actual_fields: unknown_until_authenticated_response
+    actual_pagination: unknown_until_authenticated_response
+    evidence:
+      - https://www.api-football.com/pricing
+      - https://www.api-football.com/news/post/how-to-get-all-data-from-a-league-with-api-football
+  football_data_org_free:
+    method: documented_rest_api
+    status: not_probed_no_token
+    credential_env: FOOTBALL_DATA_TOKEN
+    documented_competitions: 12
+    documented_rate_limit_per_minute: 10
+    entities_documented_free: [fixtures, delayed_scores, delayed_schedules, standings]
+    historical_roster_and_lineups: not_in_free_plan
+    actual_fields: unknown_until_authenticated_response
+    evidence:
+      - https://www.football-data.org/pricing
+      - https://docs.football-data.org/general/v4/policies.html
+  premier_league_official_html:
+    method: public_html_source_specific_parser_after_review
+    status: page_reviewed_no_adapter
+    example_publication_date: "2025-09-12"
+    example_subject: 2025_26_post_summer_squad_lists
+    usable_as_of_2025_07_01: false
+    entities_documented: [post_window_registered_squad]
+    historical_squad_at_decision_date: not_verified
+    evidence:
+      - https://www.premierleague.com/en/news/4407896/202526-premier-league-squad-lists
+      - https://www.premierleague.com/robots.txt
+  arsenal_official_html:
+    method: public_html_source_specific_parser_after_review
+    status: candidate_not_probed
+    entities_to_probe: [dated_arrival, dated_departure, manager_appointment, manager_departure]
+    historical_coverage: unknown
+  playerelo_local_snapshot:
+    method: offline_import_only
+    status: imported_current_snapshot
+    provider: playerelo
+    capture_period: "2026-11"
+    entities: [current_fit_score, current_weak_starter, coach_elo_history]
+    historical_as_of_fit_labels: unsupported
+    role_in_mvp: exploratory_only
+

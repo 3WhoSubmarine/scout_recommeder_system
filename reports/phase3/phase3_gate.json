@@ -1,0 +1,36 @@
+{
+  "created_at_utc": "2026-12-12T13:56:57+00:00",
+  "snapshot_id": "legacy_2026_11",
+  "scope_id": "arsenal_premier_league_2025_07_01",
+  "as_of_date": "2025-07-01",
+  "policy_version": "offline_depth_v1",
+  "phase2_schema_version": "0.2.0-offline-pilot",
+  "phase2_gate_status": "blocked_for_recommendations",
+  "tactical_brief_id": "arsenal_analyst_433_demo_v1",
+  "roster_players": 24,
+  "roster_unmapped_position": 1,
+  "roster_missing_prior_minutes": 1,
+  "prior_league_player_rows": 562,
+  "prior_league_missing_minutes": 0,
+  "prior_league_missing_goals": 291,
+  "prior_league_missing_expected_goals": 105,
+  "candidate_research_pool": 272,
+  "candidate_exclusions": {
+    "retrospective_roster_member": 21,
+    "insufficient_prior_minutes_for_demo": 200,
+    "position_not_mapped_to_433_slot": 69
+  },
+  "shortlist_rows": 25,
+  "research_plan_steps": 3,
+  "baseline_allocated_minutes": {
+    "conservative": 25929.75,
+    "base": 31310.0,
+    "optimistic": 33286.15
+  },
+  "required_minutes": 37620.0,
+  "quality_gap_status": "unassessed",
+  "capability_gap_status": "unassessed",
+  "tactical_fit_status": "unverified",
+  "cost_status": "unknown",
+  "overall": "research_only_blocked_for_recommendations"
+}

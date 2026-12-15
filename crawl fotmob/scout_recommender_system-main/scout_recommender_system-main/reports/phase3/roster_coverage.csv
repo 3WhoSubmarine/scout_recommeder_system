@@ -1,0 +1,11 @@
+position,roster_players,with_prior_minutes,mapped_to_slot,scope_id,as_of_date
+Attacking Midfielder,1,1,False,arsenal_premier_league_2025_07_01,2025-07-01
+Center Back,4,4,True,arsenal_premier_league_2025_07_01,2025-07-01
+Central Midfielder,3,3,True,arsenal_premier_league_2025_07_01,2025-07-01
+Defensive Midfielder,2,2,True,arsenal_premier_league_2025_07_01,2025-07-01
+Keeper,3,3,True,arsenal_premier_league_2025_07_01,2025-07-01
+Left Back,2,2,True,arsenal_premier_league_2025_07_01,2025-07-01
+Left Winger,3,3,True,arsenal_premier_league_2025_07_01,2025-07-01
+Right Back,2,2,True,arsenal_premier_league_2025_07_01,2025-07-01
+Right Winger,2,1,True,arsenal_premier_league_2025_07_01,2025-07-01
+Striker,2,2,True,arsenal_premier_league_2025_07_01,2025-07-01
